@@ -1,5 +1,5 @@
 {
-  "updated": "12/06 01:36",
+  "updated": "12/06 07:47",
   "data": {
     "USDKRW=X": {
       "name": "원/달러 환율",
@@ -47,8 +47,8 @@
     "NQ=F": {
       "name": "E-mini Nasdaq 100",
       "price": 26937.75,
-      "change": -168.75,
-      "changePct": -0.6225
+      "change": -167.75,
+      "changePct": -0.6189
     },
     "KP_night": {
       "name": "야간KP선물",
