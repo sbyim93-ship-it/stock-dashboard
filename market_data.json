@@ -1,60 +1,60 @@
 {
-  "updated": "12/11 12:15",
+  "updated": "12/12 04:34",
   "data": {
     "USDKRW=X": {
       "name": "원/달러 환율",
       "fx": true,
-      "price": 1332.97,
-      "change": 4.15,
-      "changePct": 0.3123
+      "price": 1324.54,
+      "change": -3.5699,
+      "changePct": -0.2688
     },
     "^DJI": {
       "name": "다우존스",
-      "price": 49148.5898,
-      "change": -1586.4297,
-      "changePct": -3.1269
+      "price": 49183.4609,
+      "change": 45.332,
+      "changePct": 0.0923
     },
     "^GSPC": {
       "name": "S&P 500",
-      "price": 7046.5698,
-      "change": -210.8804,
-      "changePct": -2.9057
+      "price": 7093.1299,
+      "change": 47.3398,
+      "changePct": 0.6719
     },
     "^IXIC": {
       "name": "나스닥",
-      "price": 23334.3398,
-      "change": -729.2383,
-      "changePct": -3.0305
+      "price": 23628.0645,
+      "change": 288.127,
+      "changePct": 1.2345
     },
     "^SOX": {
       "name": "필라델피아 반도체",
-      "price": 8794.9453,
-      "change": -435.3203,
-      "changePct": -4.7162
+      "price": 9190.1865,
+      "change": 393.4287,
+      "changePct": 4.4724
     },
     "ES=F": {
       "name": "E-mini S&P 500",
-      "price": 7019.0,
-      "change": -202.5,
-      "changePct": -2.8041
+      "price": 7089.75,
+      "change": 61.0,
+      "changePct": 0.8679
     },
     "YM=F": {
       "name": "E-mini Dow Jones",
-      "price": 49035.0,
-      "change": -1463.0,
-      "changePct": -2.8971
+      "price": 49206.0,
+      "change": 131.0,
+      "changePct": 0.2669
     },
     "NQ=F": {
       "name": "E-mini Nasdaq 100",
-      "price": 25777.75,
-      "change": -864.75,
-      "changePct": -3.2458
+      "price": 26341.25,
+      "change": 518.75,
+      "changePct": 2.0089
     },
     "KP_night": {
       "name": "야간KP선물",
-      "price": 775.15,
-      "change": -43.9,
-      "changePct": -5.36
+      "price": 773.6,
+      "change": -45.45,
+      "changePct": -5.55
     },
     "KQ_night": {
       "name": "야간KQ선물",
