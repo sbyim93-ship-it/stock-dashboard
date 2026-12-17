@@ -1,54 +1,54 @@
 {
-  "updated": "12/18 03:40",
+  "updated": "12/18 07:27",
   "data": {
     "USDKRW=X": {
       "name": "원/달러 환율",
       "fx": true,
-      "price": 1341.3199,
-      "change": -12.8,
-      "changePct": -0.9453
+      "price": 1339.99,
+      "change": -14.13,
+      "changePct": -1.0435
     },
     "^DJI": {
       "name": "다우존스",
-      "price": 48868.5195,
-      "change": 969.3984,
-      "changePct": 2.0238
+      "price": 48973.7891,
+      "change": 1074.668,
+      "changePct": 2.2436
     },
     "^GSPC": {
       "name": "S&P 500",
-      "price": 7178.8999,
-      "change": 209.0,
-      "changePct": 2.9986
+      "price": 7196.6001,
+      "change": 226.7002,
+      "changePct": 3.2526
     },
     "^IXIC": {
       "name": "나스닥",
-      "price": 24366.502,
-      "change": 937.2246,
-      "changePct": 4.0002
+      "price": 24420.1758,
+      "change": 990.8984,
+      "changePct": 4.2293
     },
     "^SOX": {
       "name": "필라델피아 반도체",
-      "price": 10081.9141,
-      "change": 723.5869,
-      "changePct": 7.732
+      "price": 10180.0342,
+      "change": 821.707,
+      "changePct": 8.7805
     },
     "ES=F": {
       "name": "E-mini S&P 500",
-      "price": 7251.75,
-      "change": 179.75,
-      "changePct": 2.5417
+      "price": 7247.5,
+      "change": 175.5,
+      "changePct": 2.4816
     },
     "YM=F": {
       "name": "E-mini Dow Jones",
-      "price": 49321.0,
-      "change": 913.0,
-      "changePct": 1.8861
+      "price": 49418.0,
+      "change": 1010.0,
+      "changePct": 2.0864
     },
     "NQ=F": {
       "name": "E-mini Nasdaq 100",
-      "price": 27618.5,
-      "change": 836.0,
-      "changePct": 3.1214
+      "price": 27545.25,
+      "change": 762.75,
+      "changePct": 2.8479
     },
     "KP_night": {
       "name": "야간KP선물",
