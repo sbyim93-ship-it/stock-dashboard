@@ -1,60 +1,60 @@
 {
-  "updated": "12/23 05:58",
+  "updated": "12/23 09:57",
   "data": {
     "USDKRW=X": {
       "name": "원/달러 환율",
       "fx": true,
-      "price": 1336.98,
-      "change": 4.78,
-      "changePct": 0.3588
+      "price": 1336.08,
+      "change": -0.51,
+      "changePct": -0.0382
     },
     "^DJI": {
       "name": "다우존스",
-      "price": 49819.9414,
-      "change": 19.1328,
-      "changePct": 0.0384
+      "price": 49799.8,
+      "change": -1.0086,
+      "changePct": -0.002
     },
     "^GSPC": {
       "name": "S&P 500",
-      "price": 7322.1201,
-      "change": -26.4199,
-      "changePct": -0.3595
+      "price": 7318.0698,
+      "change": -30.4702,
+      "changePct": -0.4146
     },
     "^IXIC": {
       "name": "나스닥",
-      "price": 24759.8262,
-      "change": -255.3594,
-      "changePct": -1.0208
+      "price": 24745.9805,
+      "change": -269.2051,
+      "changePct": -1.0762
     },
     "^SOX": {
       "name": "필라델피아 반도체",
-      "price": 9680.208,
-      "change": -447.793,
-      "changePct": -4.4213
+      "price": 9662.6348,
+      "change": -465.3662,
+      "changePct": -4.5948
     },
     "ES=F": {
       "name": "E-mini S&P 500",
-      "price": 7378.25,
-      "change": -33.25,
-      "changePct": -0.4486
+      "price": 7389.75,
+      "change": -21.75,
+      "changePct": -0.2935
     },
     "YM=F": {
       "name": "E-mini Dow Jones",
-      "price": 50163.0,
-      "change": -104.0,
-      "changePct": -0.2069
+      "price": 50185.0,
+      "change": -82.0,
+      "changePct": -0.1631
     },
     "NQ=F": {
       "name": "E-mini Nasdaq 100",
-      "price": 27771.5,
-      "change": -307.0,
-      "changePct": -1.0934
+      "price": 27865.5,
+      "change": -213.0,
+      "changePct": -0.7586
     },
     "KP_night": {
       "name": "야간KP선물",
-      "price": 785.45,
-      "change": -22.55,
-      "changePct": -2.79
+      "price": 808.35,
+      "change": -22.9,
+      "changePct": -2.92
     },
     "KQ_night": {
       "name": "야간KQ선물",
