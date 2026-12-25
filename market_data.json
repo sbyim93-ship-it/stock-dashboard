@@ -1,12 +1,12 @@
 {
-  "updated": "12/25 12:17",
+  "updated": "12/25 19:39",
   "data": {
     "USDKRW=X": {
       "name": "원/달러 환율",
       "fx": true,
-      "price": 1333.1,
-      "change": 0.12,
-      "changePct": 0.009
+      "price": 1333.8,
+      "change": 0.8201,
+      "changePct": 0.0615
     },
     "^DJI": {
       "name": "다우존스",
@@ -28,8 +28,8 @@
     },
     "^SOX": {
       "name": "필라델피아 반도체",
-      "price": 9743.2529,
-      "change": -86.8291,
+      "price": 9743.25,
+      "change": -86.832,
       "changePct": -0.8833
     },
     "ES=F": {
