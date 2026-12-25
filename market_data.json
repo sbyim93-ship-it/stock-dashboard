@@ -1,12 +1,12 @@
 {
-  "updated": "12/26 02:22",
+  "updated": "12/26 07:00",
   "data": {
     "USDKRW=X": {
       "name": "원/달러 환율",
       "fx": true,
-      "price": 1342.14,
-      "change": 9.16,
-      "changePct": 0.6872
+      "price": 1332.78,
+      "change": -0.2,
+      "changePct": -0.015
     },
     "^DJI": {
       "name": "다우존스",
