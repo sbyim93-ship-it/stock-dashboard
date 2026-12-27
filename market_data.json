@@ -1,5 +1,5 @@
 {
-  "updated": "12/27 11:02",
+  "updated": "12/27 17:39",
   "data": {
     "USDKRW=X": {
       "name": "원/달러 환율",
@@ -34,21 +34,21 @@
     },
     "ES=F": {
       "name": "E-mini S&P 500",
-      "price": 7494.25,
-      "change": 39.5,
-      "changePct": 0.5299
+      "price": 7490.25,
+      "change": 35.5,
+      "changePct": 0.4762
     },
     "YM=F": {
       "name": "E-mini Dow Jones",
-      "price": 50880.0,
-      "change": 235.0,
-      "changePct": 0.464
+      "price": 50857.0,
+      "change": 212.0,
+      "changePct": 0.4186
     },
     "NQ=F": {
       "name": "E-mini Nasdaq 100",
-      "price": 28272.5,
-      "change": 120.5,
-      "changePct": 0.428
+      "price": 28246.5,
+      "change": 94.5,
+      "changePct": 0.3357
     },
     "KP_night": {
       "name": "야간KP선물",
