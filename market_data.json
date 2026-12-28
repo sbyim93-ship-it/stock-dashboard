@@ -1,12 +1,12 @@
 {
-  "updated": "12/28 08:26",
+  "updated": "12/28 12:00",
   "data": {
     "USDKRW=X": {
       "name": "원/달러 환율",
       "fx": true,
-      "price": 1333.16,
-      "change": 0.1801,
-      "changePct": 0.0135
+      "price": 1335.12,
+      "change": 2.34,
+      "changePct": 0.1756
     },
     "^DJI": {
       "name": "다우존스",
@@ -34,27 +34,27 @@
     },
     "ES=F": {
       "name": "E-mini S&P 500",
-      "price": 7476.0,
-      "change": -18.25,
-      "changePct": -0.2435
+      "price": 7472.0,
+      "change": -22.25,
+      "changePct": -0.2969
     },
     "YM=F": {
       "name": "E-mini Dow Jones",
-      "price": 50813.0,
-      "change": -67.0,
-      "changePct": -0.1317
+      "price": 50830.0,
+      "change": -50.0,
+      "changePct": -0.0983
     },
     "NQ=F": {
       "name": "E-mini Nasdaq 100",
-      "price": 28139.25,
-      "change": -133.25,
-      "changePct": -0.4713
+      "price": 28109.75,
+      "change": -162.75,
+      "changePct": -0.5756
     },
     "KP_night": {
       "name": "야간KP선물",
-      "price": 796.75,
-      "change": 0.0,
-      "changePct": 0.0
+      "price": 788.55,
+      "change": -8.2,
+      "changePct": -1.03
     },
     "KQ_night": {
       "name": "야간KQ선물",
