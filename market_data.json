@@ -1,60 +1,60 @@
 {
-  "updated": "12/30 04:10",
+  "updated": "12/30 09:29",
   "data": {
     "USDKRW=X": {
       "name": "원/달러 환율",
       "fx": true,
-      "price": 1332.1899,
-      "change": -5.8401,
-      "changePct": -0.4365
+      "price": 1334.48,
+      "change": 3.0599,
+      "changePct": 0.2298
     },
     "^DJI": {
       "name": "다우존스",
-      "price": 50425.3281,
-      "change": -56.9219,
-      "changePct": -0.1128
+      "price": 50455.9414,
+      "change": -26.3086,
+      "changePct": -0.0521
     },
     "^GSPC": {
       "name": "S&P 500",
-      "price": 7386.0898,
-      "change": -33.1304,
-      "changePct": -0.4465
+      "price": 7393.3999,
+      "change": -25.8203,
+      "changePct": -0.348
     },
     "^IXIC": {
       "name": "나스닥",
-      "price": 24918.168,
-      "change": -165.7695,
-      "changePct": -0.6609
+      "price": 24936.332,
+      "change": -147.6055,
+      "changePct": -0.5884
     },
     "^SOX": {
       "name": "필라델피아 반도체",
-      "price": 9627.1602,
-      "change": -195.7529,
-      "changePct": -1.9928
+      "price": 9634.7969,
+      "change": -188.1162,
+      "changePct": -1.9151
     },
     "ES=F": {
       "name": "E-mini S&P 500",
-      "price": 7444.75,
-      "change": -36.0,
-      "changePct": -0.4812
+      "price": 7448.0,
+      "change": -32.75,
+      "changePct": -0.4378
     },
     "YM=F": {
       "name": "E-mini Dow Jones",
-      "price": 50735.0,
-      "change": -79.0,
-      "changePct": -0.1555
+      "price": 50819.0,
+      "change": 5.0,
+      "changePct": 0.0098
     },
     "NQ=F": {
       "name": "E-mini Nasdaq 100",
-      "price": 28025.5,
-      "change": -185.25,
-      "changePct": -0.6567
+      "price": 27979.0,
+      "change": -231.75,
+      "changePct": -0.8215
     },
     "KP_night": {
       "name": "야간KP선물",
-      "price": 802.45,
-      "change": -23.75,
-      "changePct": -3.05
+      "price": 784.85,
+      "change": -17.6,
+      "changePct": -2.19
     },
     "KQ_night": {
       "name": "야간KQ선물",
