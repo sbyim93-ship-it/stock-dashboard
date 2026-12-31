@@ -1,12 +1,12 @@
 {
-  "updated": "12/31 10:26",
+  "updated": "12/31 17:08",
   "data": {
     "USDKRW=X": {
       "name": "원/달러 환율",
       "fx": true,
-      "price": 1332.05,
-      "change": -2.6399,
-      "changePct": -0.1978
+      "price": 1329.95,
+      "change": -4.4801,
+      "changePct": -0.3357
     },
     "^DJI": {
       "name": "다우존스",
@@ -22,31 +22,31 @@
     },
     "^IXIC": {
       "name": "나스닥",
-      "price": 24729.8184,
-      "change": -206.1289,
+      "price": 24729.8203,
+      "change": -206.127,
       "changePct": -0.8266
     },
     "^SOX": {
       "name": "필라델피아 반도체",
-      "price": 9491.3506,
-      "change": -146.209,
+      "price": 9491.3496,
+      "change": -146.21,
       "changePct": -1.5171
     },
     "ES=F": {
       "name": "E-mini S&P 500",
-      "price": 7386.5,
+      "price": 7363.25,
       "change": null,
       "changePct": null
     },
     "YM=F": {
       "name": "E-mini Dow Jones",
-      "price": 50252.0,
+      "price": 50080.0,
       "change": null,
       "changePct": null
     },
     "NQ=F": {
       "name": "E-mini Nasdaq 100",
-      "price": 27825.5,
+      "price": 27721.0,
       "change": null,
       "changePct": null
     },
