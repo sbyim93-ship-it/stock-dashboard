@@ -1,12 +1,12 @@
 {
-  "updated": "01/01 06:54",
+  "updated": "01/01 11:15",
   "data": {
     "USDKRW=X": {
       "name": "원/달러 환율",
       "fx": true,
-      "price": 1331.03,
-      "change": -3.4,
-      "changePct": -0.2548
+      "price": 1330.31,
+      "change": -4.1201,
+      "changePct": -0.3088
     },
     "^DJI": {
       "name": "다우존스",
@@ -34,19 +34,19 @@
     },
     "ES=F": {
       "name": "E-mini S&P 500",
-      "price": 7313.75,
+      "price": 7306.0,
       "change": null,
       "changePct": null
     },
     "YM=F": {
       "name": "E-mini Dow Jones",
-      "price": 49779.0,
+      "price": 49730.0,
       "change": null,
       "changePct": null
     },
     "NQ=F": {
       "name": "E-mini Nasdaq 100",
-      "price": 27500.75,
+      "price": 27471.0,
       "change": null,
       "changePct": null
     },
